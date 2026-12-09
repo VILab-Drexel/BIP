@@ -1,0 +1,12 @@
+torch==2.4.1
+torchvision==0.19.1
+numpy==1.26.4
+diffusers==0.25.1
+transformers==4.37.1
+accelerate==0.25.0
+huggingface-hub==0.20.2
+opencv-python-headless==4.10.0.84
+Pillow
+safetensors
+einops
+tqdm
